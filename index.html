@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customizable To-Do List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="customization">
+    <label>
+      Font:
+      <select id="font-family">
+        <option value="Arial, sans-serif">Arial</option>
+        <option value="'Courier New', Courier, monospace">Courier New</option>
+        <option value="'Times New Roman', Times, serif">Times New Roman</option>
+        <option value="'Segoe UI', Verdana, Geneva, sans-serif">Segoe UI</option>
+      </select>
+    </label>
+    <label>
+      Font Size:
+      <input type="number" id="font-size" min="12" max="40" value="18"> px
+    </label>
+    <label>
+      Text Color:
+      <input type="color" id="text-color" value="#000000">
+    </label>
+    <label>
+      Background Color:
+      <input type="color" id="bg-color" value="#ffffff">
+    </label>
+  </div>
+  <div class="todo-container">
+    <h2>My To-Do List</h2>
+    <form id="todo-form">
+      <input id="new-task" type="text" placeholder="Add a new task..." required>
+      <button type="submit">Add</button>
+    </form>
+    <ul id="todo-list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
